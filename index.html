@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>All-in-One Tools</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <button class="toggle" id="toggleSidebar" aria-label="Toggle sidebar">☰</button>
+    <nav class="nav">
+      <button class="nav-btn" data-app="calculator" title="Calculator">
+        <span class="icon">🧮</span><span class="label">Calculator</span>
+      </button>
+      <button class="nav-btn" data-app="weather" title="Weather">
+        <span class="icon">🌤️</span><span class="label">Weather</span>
+      </button>
+      <button class="nav-btn" data-app="currency" title="Currency">
+        <span class="icon">💱</span><span class="label">Currency</span>
+      </button>
+    </nav>
+  </aside>
+
+  <header class="header" id="header">
+    <h1 id="pageTitle">All-in-One Tools</h1>
+  </header>
+
+  <main class="main" id="main">
+    <section id="appRoot" class="app-center">
+      <div class="card">
+        <p>Select a tool from the sidebar.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Config first, then main -->
+  <script type="module" src="js/config.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
